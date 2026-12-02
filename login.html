@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartCampus | Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar public-nav">
+
+        <a class="brand" href="index.html">
+            <span>🎓</span> Smart<span>Campus</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="help.html">Help</a>
+        </nav>
+
+        <a class="btn btn-primary" href="login.html">Login</a>
+
+    </header>
+
+
+    <main class="auth-wrap">
+
+        <section class="auth-card">
+
+            <!-- Step 1: Select User Role -->
+            <div id="roleStep">
+
+                <div class="auth-logo">🎓</div>
+
+                <p class="eyebrow centered">
+                    WELCOME TO SMARTCAMPUS
+                </p>
+
+                <h1>Who are you?</h1>
+
+                <p class="muted centered">
+                    Select your role to continue to login.
+                </p>
+
+                <div class="role-select">
+
+                    <!-- Student Role -->
+                    <button class="role-card" data-select-role="student">
+
+                        <span class="role-icon">🎓</span>
+
+                        <span>
+                            <b>Student</b>
+                            <small>
+                                Discover events, opportunities & your dashboard
+                            </small>
+                        </span>
+
+                        <strong>→</strong>
+
+                    </button>
+
+
+                    <!-- Society Role -->
+                    <button class="role-card" data-select-role="society">
+
+                        <span class="role-icon">👥</span>
+
+                        <span>
+                            <b>Society / Organizer</b>
+                            <small>
+                                Create events and manage participation
+                            </small>
+                        </span>
+
+                        <strong>→</strong>
+
+                    </button>
+
+
+                    <!-- Admin Role -->
+                    <button class="role-card" data-select-role="admin">
+
+                        <span class="role-icon">🛡️</span>
+
+                        <span>
+                            <b>College Admin</b>
+                            <small>
+                                Manage official college activities and opportunities
+                            </small>
+                        </span>
+
+                        <strong>→</strong>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Step 2: Login Form -->
+            <div id="loginStep" class="hidden">
+
+                <button id="backToRoles" class="back-link" type="button">
+                    ← Change role
+                </button>
+
+                <div class="auth-logo">🎓</div>
+
+                <p id="roleEyebrow" class="eyebrow centered">
+                    STUDENT LOGIN
+                </p>
+
+                <h1 id="loginTitle">Login as a Student</h1>
+
+                <p id="loginSubtitle" class="muted centered">
+                    Access events, opportunities, registrations and your student dashboard.
+                </p>
+
+
+                <!-- Login Form -->
+                <form id="loginForm" class="form">
+
+                    <label>
+                        College Email / College ID
+
+                        <input
+                            id="email"
+                            type="text"
+                            placeholder="College email or college ID"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        Password
+
+                        <input
+                            id="password"
+                            type="password"
+                            placeholder="Enter password"
+                            required
+                        >
+                    </label>
+
+
+                    <div class="form-row">
+
+                        <label class="check">
+                            <input type="checkbox">
+                            Remember me
+                        </label>
+
+                        <a href="#">Forgot Password?</a>
+
+                    </div>
+
+
+                    <button class="btn btn-primary full" type="submit">
+                        Login
+                    </button>
+
+                </form>
+
+
+                <p class="centered muted small-text register-prompt">
+
+                    Don’t have an account?
+
+                    <button
+                        type="button"
+                        id="showRegister"
+                        class="text-link"
+                    >
+                        Register here
+                    </button>
+
+                </p>
+
+            </div>
+
+
+            <!-- Step 3: Registration Form -->
+            <div id="registerStep" class="hidden">
+
+                <button id="backToLogin" class="back-link" type="button">
+                    ← Back to login
+                </button>
+
+                <div class="auth-logo">📝</div>
+
+                <p id="registerEyebrow" class="eyebrow centered">
+                    STUDENT REGISTRATION
+                </p>
+
+                <h1 id="registerTitle">
+                    Create your Student Account
+                </h1>
+
+                <p id="registerSubtitle" class="muted centered">
+                    Use your college details to create an account.
+                </p>
+
+
+                <!-- Registration Form -->
+                <form id="registerForm" class="form">
+
+                    <label>
+                        Full Name
+
+                        <input
+                            id="registerName"
+                            type="text"
+                            placeholder="Your full name"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        College Email
+
+                        <input
+                            id="registerEmail"
+                            type="email"
+                            placeholder="name@college.edu.in"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        College ID
+
+                        <input
+                            id="registerCollegeId"
+                            type="text"
+                            placeholder="Your college ID"
+                            required
+                        >
+                    </label>
+
+
+                    <!-- Department and Year -->
+                    <div class="grid-2 auth-grid-compact">
+
+                        <label>
+                            Department
+
+                            <input
+                                id="registerDepartment"
+                                type="text"
+                                placeholder="CSE"
+                                required
+                            >
+                        </label>
+
+                        <label>
+                            Year
+
+                            <input
+                                id="registerYear"
+                                type="text"
+                                placeholder="3rd Year"
+                                required
+                            >
+                        </label>
+
+                    </div>
+
+
+                    <label>
+                        Phone
+
+                        <input
+                            id="registerPhone"
+                            type="tel"
+                            placeholder="10-digit phone number"
+                        >
+                    </label>
+
+
+                    <label>
+                        Password
+
+                        <input
+                            id="registerPassword"
+                            type="password"
+                            placeholder="Create a password"
+                            minlength="8"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        Confirm Password
+
+                        <input
+                            id="registerConfirmPassword"
+                            type="password"
+                            placeholder="Confirm your password"
+                            minlength="8"
+                            required
+                        >
+                    </label>
+
+
+                    <button class="btn btn-primary full" type="submit">
+                        Create Account
+                    </button>
+
+                </form>
+
+
+                <!-- Admin Registration Information -->
+                <p class="centered muted small-text" id="registerAdminNote">
+                    Admin accounts are created by the college and cannot be self-registered.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+
+</body>
+</html>
